@@ -1,14 +1,14 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "imgonnacream",
+    "username": "tuff",
     "password": "",
     "type": "offline"
   },
   "server": {
     "ip": "staBBo-ztQx.aternos.me",
     "port": 39566,
-    "version": "",
+    "version": "26.3",
     "try-creative": false
   },
   "position": {
